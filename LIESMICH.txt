@@ -1,0 +1,26 @@
+Snow Visuals 1.2.0
+
+BAUEN
+  Alles in dein GitHub-Repo hochladen -> Tab "Actions" -> "build" -> Artefakt "SnowVisuals" (die jar).
+
+TASTEN (in Minecraft unter Steuerung änderbar)
+  Rechte Shift  Menü
+  K             Lyrics Play/Pause
+  J             Lyrics von vorne
+
+SKY LYRICS MIT SPOTIFY (nur Windows, Spotify Desktop-App)
+  Einfach in Spotify Musik starten. Titel und Position werden automatisch gelesen,
+  kein Login nötig. Pause und Spulen werden übernommen.
+  Läuft es versetzt: "+0.5s" (Lyrics früher) / "-0.5s" (später), wird gespeichert.
+  Ausschalten: Menü -> "Sky Lyrics" -> "Spotify Sync".
+  Dabei werden Titel und Interpret des laufenden Songs an lrclib.net gesendet.
+  Nicht jeder Song hat dort synchrone Lyrics.
+
+OHNE SPOTIFY (z. B. YouTube)
+  Menü -> "Sky Lyrics" -> Songname eingeben -> Suchen -> Song anklicken,
+  dann Song starten und gleichzeitig J drücken.
+  Eigene .lrc-Dateien: config/snowvisuals/lyrics/
+  Die Suche geht über lrclib.net (bei der Handsuche wird dein Suchtext gesendet).
+  Eigene Farbe: Colors -> "Lyrics", dann Look "Eigene Farbe".
+
+Neue Visuals sind standardmäßig aus, du schaltest sie im Menü an.
